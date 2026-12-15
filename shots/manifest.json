@@ -1,11 +1,73 @@
 {
- "generated": "2026-12-14T03:50:34.311Z",
+ "generated": "2026-12-15T03:48:26.872Z",
  "user": {
   "login": "fgilde",
   "publicRepos": 76,
   "followers": 40
  },
  "repos": [
+  {
+   "name": "MudBlazor.Extensions",
+   "description": "MudBlazor.Extensions from https://www.mudex.org is a small extension for MudBlazor from https://mudblazor.com",
+   "language": "C#",
+   "stars": 327,
+   "forks": 30,
+   "issues": 0,
+   "topics": [],
+   "pushed": "2026-12-14T09:09:55Z",
+   "hasPages": true,
+   "isFork": false,
+   "isSelf": false,
+   "homepage": "http://www.mudex.org",
+   "url": "https://www.mudex.org",
+   "shot": "MudBlazor.Extensions.jpg",
+   "framable": true
+  },
+  {
+   "name": "AspireUI",
+   "description": "AspireUI is a visual canvas for .NET Aspire. Drag out resources and wire references, or edit real C# with Roslyn IntelliSense — both stay in sync. Run a stack and watch live per-resource status, publish to Docker Compose, Kubernetes, Bicep or an Aspire manifest, and even host apps like an app store, with 139+ ready-made containers.",
+   "language": "C#",
+   "stars": 5,
+   "forks": 1,
+   "issues": 2,
+   "topics": [],
+   "pushed": "2026-12-14T04:30:14Z",
+   "hasPages": true,
+   "isFork": false,
+   "isSelf": false,
+   "homepage": "https://fgilde.github.io/AspireUI/",
+   "url": "https://fgilde.github.io/AspireUI/",
+   "shot": "AspireUI.jpg",
+   "framable": true
+  },
+  {
+   "name": "fgilde",
+   "description": "",
+   "language": "",
+   "stars": 5,
+   "forks": 0,
+   "issues": 0,
+   "topics": [],
+   "pushed": "2026-12-14T04:08:51Z",
+   "hasPages": false,
+   "isFork": false,
+   "isSelf": false,
+   "homepage": null
+  },
+  {
+   "name": "fgilde.github.io",
+   "description": "Live showcase of every fgilde repo with a GitHub Pages site — https://fgilde.github.io/",
+   "language": "HTML",
+   "stars": 3,
+   "forks": 0,
+   "issues": 0,
+   "topics": [],
+   "pushed": "2026-12-14T03:50:36Z",
+   "hasPages": true,
+   "isFork": false,
+   "isSelf": true,
+   "homepage": null
+  },
   {
    "name": "CoworkeeLib",
    "description": "Modular application framework for .NET 10: modules, dispatcher, EF Core audit and outbox, ASP.NET Core and Aspire integration",
@@ -22,34 +84,6 @@
    "url": "https://fgilde.github.io/CoworkeeLib/",
    "shot": "CoworkeeLib.jpg",
    "framable": true
-  },
-  {
-   "name": "fgilde",
-   "description": "",
-   "language": "",
-   "stars": 5,
-   "forks": 0,
-   "issues": 0,
-   "topics": [],
-   "pushed": "2026-12-13T04:08:19Z",
-   "hasPages": false,
-   "isFork": false,
-   "isSelf": false,
-   "homepage": null
-  },
-  {
-   "name": "fgilde.github.io",
-   "description": "Live showcase of every fgilde repo with a GitHub Pages site — https://fgilde.github.io/",
-   "language": "HTML",
-   "stars": 3,
-   "forks": 0,
-   "issues": 0,
-   "topics": [],
-   "pushed": "2026-12-13T03:48:58Z",
-   "hasPages": true,
-   "isFork": false,
-   "isSelf": true,
-   "homepage": null
   },
   {
    "name": "metube",
@@ -100,29 +134,12 @@
    "framable": true
   },
   {
-   "name": "MudBlazor.Extensions",
-   "description": "MudBlazor.Extensions from https://www.mudex.org is a small extension for MudBlazor from https://mudblazor.com",
-   "language": "C#",
-   "stars": 327,
-   "forks": 30,
-   "issues": 0,
-   "topics": [],
-   "pushed": "2026-12-11T20:12:35Z",
-   "hasPages": true,
-   "isFork": false,
-   "isSelf": false,
-   "homepage": "http://www.mudex.org",
-   "url": "https://www.mudex.org",
-   "shot": "MudBlazor.Extensions.jpg",
-   "framable": true
-  },
-  {
    "name": "hausverwaltung",
    "description": "Complete property-management software for rental and HOA (WEG) administration. Multi-tenant, role-based, bilingual (DE/EN).",
    "language": "TypeScript",
-   "stars": 30,
-   "forks": 14,
-   "issues": 46,
+   "stars": 31,
+   "forks": 15,
+   "issues": 49,
    "topics": [
     "betriebskostenabrechnung",
     "docker",
@@ -246,23 +263,6 @@
    "framable": true
   },
   {
-   "name": "AspireUI",
-   "description": "AspireUI is a visual canvas for .NET Aspire. Drag out resources and wire references, or edit real C# with Roslyn IntelliSense — both stay in sync. Run a stack and watch live per-resource status, publish to Docker Compose, Kubernetes, Bicep or an Aspire manifest, and even host apps like an app store, with 139+ ready-made containers.",
-   "language": "C#",
-   "stars": 5,
-   "forks": 1,
-   "issues": 2,
-   "topics": [],
-   "pushed": "2026-12-07T04:26:08Z",
-   "hasPages": true,
-   "isFork": false,
-   "isSelf": false,
-   "homepage": "https://fgilde.github.io/AspireUI/",
-   "url": "https://fgilde.github.io/AspireUI/",
-   "shot": "AspireUI.jpg",
-   "framable": true
-  },
-  {
    "name": "Midway",
    "description": "Midway — the developer debugging proxy: record, filter, pause, edit, mock and fail HTTP traffic between your services. Aspire-ready.",
    "language": "C#",
@@ -305,7 +305,7 @@
    "name": "AirWorks",
    "description": "Framework-free web desktop and micro-frontend shell",
    "language": "TypeScript",
-   "stars": 5,
+   "stars": 6,
    "forks": 1,
    "issues": 0,
    "topics": [],
@@ -466,7 +466,7 @@
    "name": "QuickRun",
    "description": "Run any git repository with one click - from the GitHub page you found it on",
    "language": "C#",
-   "stars": 10,
+   "stars": 11,
    "forks": 2,
    "issues": 0,
    "topics": [],
@@ -1189,10 +1189,10 @@
   {
    "registry": "nuget",
    "name": "MudBlazor.Extensions",
-   "version": "9.14.6",
+   "version": "9.15.0",
    "description": "MudBlazor.Extensions is a small extension library for MudBlazor from https://mudblazor.com/",
    "downloads": 936806,
-   "icon": "https://api.nuget.org/v3-flatcontainer/mudblazor.extensions/9.14.6/icon",
+   "icon": "https://api.nuget.org/v3-flatcontainer/mudblazor.extensions/9.15.0/icon",
    "url": "https://www.nuget.org/packages/MudBlazor.Extensions",
    "repo": null,
    "tags": [
@@ -1452,7 +1452,7 @@
    "name": "@coworkee/client",
    "version": "0.1.57",
    "description": "Typed client for the API of Coworkee apps: OpenAPI types, BFF session, theme, texts and OData helpers",
-   "downloads": 25755,
+   "downloads": 25855,
    "icon": null,
    "url": "https://www.npmjs.com/package/@coworkee/client",
    "repo": "git+https://github.com/fgilde/CoworkeeLib.git",
@@ -1467,7 +1467,7 @@
    "name": "@coworkee/airworks",
    "version": "0.1.57",
    "description": "AirWorks web desktop for Coworkee apps: sign-in through the app's BFF, theme, texts, realtime and apps for settings, files, data, chat, reports, the assistant and the administration",
-   "downloads": 24577,
+   "downloads": 24684,
    "icon": null,
    "url": "https://www.npmjs.com/package/@coworkee/airworks",
    "repo": "git+https://github.com/fgilde/CoworkeeLib.git",
@@ -2443,7 +2443,7 @@
    "name": "@fgilde/embed-fonts",
    "version": "1.0.6",
    "description": "Injects content of font files into stylesheets by replacing the relative url() paths with base64 encoded data.",
-   "downloads": 1513,
+   "downloads": 1535,
    "icon": null,
    "url": "https://www.npmjs.com/package/@fgilde/embed-fonts",
    "repo": "git+https://github.com/fgilde/embed-fonts.git",
@@ -2458,7 +2458,7 @@
    "name": "@fgilde/remote-dependencies",
    "version": "1.0.6",
    "description": "Simple mapping for remote files to download them locally",
-   "downloads": 1486,
+   "downloads": 1512,
    "icon": null,
    "url": "https://www.npmjs.com/package/@fgilde/remote-dependencies",
    "repo": "git+https://github.com/fgilde/remote-dependencies.git",
@@ -2470,10 +2470,25 @@
   },
   {
    "registry": "npm",
+   "name": "sabio-typescript-client",
+   "version": "1.0.48",
+   "description": "This is a Typescript client for SABIO Knowledge API",
+   "downloads": 1303,
+   "icon": null,
+   "url": "https://www.npmjs.com/package/sabio-typescript-client",
+   "repo": null,
+   "tags": [
+    "SABIO Knowledge Client",
+    "SABIO Client",
+    "SABIO API"
+   ]
+  },
+  {
+   "registry": "npm",
    "name": "@fgilde/ngx-property-grid",
    "version": "9.0.6",
    "description": "A small and simple property grid in angular to view/edit POJOs, excellent if you have a \"settings\" object you want to give the user to edit.",
-   "downloads": 1259,
+   "downloads": 1263,
    "icon": null,
    "url": "https://www.npmjs.com/package/@fgilde/ngx-property-grid",
    "repo": "git+https://github.com/fgilde/ngx-property-grid.git",
@@ -2488,7 +2503,7 @@
    "name": "@fgilde/ngx-template",
    "version": "1.1.1",
    "description": "A strengthened angular template",
-   "downloads": 1241,
+   "downloads": 1245,
    "icon": null,
    "url": "https://www.npmjs.com/package/@fgilde/ngx-template",
    "repo": "git+https://github.com/fgilde/ngx-template.git",
@@ -2510,21 +2525,6 @@
     "aspire",
     "supabase",
     "lovable"
-   ]
-  },
-  {
-   "registry": "npm",
-   "name": "sabio-typescript-client",
-   "version": "1.0.48",
-   "description": "This is a Typescript client for SABIO Knowledge API",
-   "downloads": 1097,
-   "icon": null,
-   "url": "https://www.npmjs.com/package/sabio-typescript-client",
-   "repo": null,
-   "tags": [
-    "SABIO Knowledge Client",
-    "SABIO Client",
-    "SABIO API"
    ]
   },
   {
@@ -2607,7 +2607,7 @@
    "name": "@fgilde/dockwipe",
    "version": "1.0.9",
    "description": "Can delete the whole world of docker images",
-   "downloads": 437,
+   "downloads": 474,
    "icon": null,
    "url": "https://www.npmjs.com/package/@fgilde/dockwipe",
    "repo": "git+https://github.com/fgilde/dockwipe.git",
@@ -2709,21 +2709,6 @@
   },
   {
    "registry": "nuget",
-   "name": "Coworkee.Search.Meilisearch",
-   "version": "0.1.57",
-   "description": "Meilisearch provider for Coworkee.Search: a light search engine in one small container; no fuzzy filters.",
-   "downloads": 0,
-   "icon": "https://api.nuget.org/v3-flatcontainer/coworkee.search.meilisearch/0.1.57/icon",
-   "url": "https://www.nuget.org/packages/Coworkee.Search.Meilisearch",
-   "repo": null,
-   "tags": [
-    "coworkee",
-    "framework",
-    "modular"
-   ]
-  },
-  {
-   "registry": "nuget",
    "name": "MidwayProxy.Client",
    "version": "0.1.5",
    "description": "Client, models and expression language for Midway, the developer debugging proxy: read recorded traffic, wait for and assert on requests in integration tests, add mocks, delays, failures and breakpoints from code.",
@@ -2735,6 +2720,21 @@
     "midway",
     "proxy",
     "debugging"
+   ]
+  },
+  {
+   "registry": "nuget",
+   "name": "Coworkee.Search.Meilisearch",
+   "version": "0.1.57",
+   "description": "Meilisearch provider for Coworkee.Search: a light search engine in one small container; no fuzzy filters.",
+   "downloads": 0,
+   "icon": "https://api.nuget.org/v3-flatcontainer/coworkee.search.meilisearch/0.1.57/icon",
+   "url": "https://www.nuget.org/packages/Coworkee.Search.Meilisearch",
+   "repo": null,
+   "tags": [
+    "coworkee",
+    "framework",
+    "modular"
    ]
   },
   {

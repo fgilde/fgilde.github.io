@@ -1,11 +1,39 @@
 {
- "generated": "2026-12-15T03:48:26.872Z",
+ "generated": "2026-12-16T03:40:30.679Z",
  "user": {
   "login": "fgilde",
   "publicRepos": 76,
   "followers": 40
  },
  "repos": [
+  {
+   "name": "fgilde",
+   "description": "",
+   "language": "",
+   "stars": 5,
+   "forks": 0,
+   "issues": 0,
+   "topics": [],
+   "pushed": "2026-12-15T04:08:29Z",
+   "hasPages": false,
+   "isFork": false,
+   "isSelf": false,
+   "homepage": null
+  },
+  {
+   "name": "fgilde.github.io",
+   "description": "Live showcase of every fgilde repo with a GitHub Pages site — https://fgilde.github.io/",
+   "language": "HTML",
+   "stars": 3,
+   "forks": 0,
+   "issues": 0,
+   "topics": [],
+   "pushed": "2026-12-15T03:48:28Z",
+   "hasPages": true,
+   "isFork": false,
+   "isSelf": true,
+   "homepage": null
+  },
   {
    "name": "MudBlazor.Extensions",
    "description": "MudBlazor.Extensions from https://www.mudex.org is a small extension for MudBlazor from https://mudblazor.com",
@@ -39,34 +67,6 @@
    "url": "https://fgilde.github.io/AspireUI/",
    "shot": "AspireUI.jpg",
    "framable": true
-  },
-  {
-   "name": "fgilde",
-   "description": "",
-   "language": "",
-   "stars": 5,
-   "forks": 0,
-   "issues": 0,
-   "topics": [],
-   "pushed": "2026-12-14T04:08:51Z",
-   "hasPages": false,
-   "isFork": false,
-   "isSelf": false,
-   "homepage": null
-  },
-  {
-   "name": "fgilde.github.io",
-   "description": "Live showcase of every fgilde repo with a GitHub Pages site — https://fgilde.github.io/",
-   "language": "HTML",
-   "stars": 3,
-   "forks": 0,
-   "issues": 0,
-   "topics": [],
-   "pushed": "2026-12-14T03:50:36Z",
-   "hasPages": true,
-   "isFork": false,
-   "isSelf": true,
-   "homepage": null
   },
   {
    "name": "CoworkeeLib",
@@ -139,7 +139,7 @@
    "language": "TypeScript",
    "stars": 31,
    "forks": 15,
-   "issues": 49,
+   "issues": 62,
    "topics": [
     "betriebskostenabrechnung",
     "docker",
@@ -1433,6 +1433,21 @@
    ]
   },
   {
+   "registry": "npm",
+   "name": "@coworkee/client",
+   "version": "0.1.57",
+   "description": "Typed client for the API of Coworkee apps: OpenAPI types, BFF session, theme, texts and OData helpers",
+   "downloads": 26542,
+   "icon": null,
+   "url": "https://www.npmjs.com/package/@coworkee/client",
+   "repo": "git+https://github.com/fgilde/CoworkeeLib.git",
+   "tags": [
+    "coworkee",
+    "openapi",
+    "client"
+   ]
+  },
+  {
    "registry": "nuget",
    "name": "Coworkee.OData",
    "version": "0.1.57",
@@ -1449,25 +1464,10 @@
   },
   {
    "registry": "npm",
-   "name": "@coworkee/client",
-   "version": "0.1.57",
-   "description": "Typed client for the API of Coworkee apps: OpenAPI types, BFF session, theme, texts and OData helpers",
-   "downloads": 25855,
-   "icon": null,
-   "url": "https://www.npmjs.com/package/@coworkee/client",
-   "repo": "git+https://github.com/fgilde/CoworkeeLib.git",
-   "tags": [
-    "coworkee",
-    "openapi",
-    "client"
-   ]
-  },
-  {
-   "registry": "npm",
    "name": "@coworkee/airworks",
    "version": "0.1.57",
    "description": "AirWorks web desktop for Coworkee apps: sign-in through the app's BFF, theme, texts, realtime and apps for settings, files, data, chat, reports, the assistant and the administration",
-   "downloads": 24684,
+   "downloads": 25242,
    "icon": null,
    "url": "https://www.npmjs.com/package/@coworkee/airworks",
    "repo": "git+https://github.com/fgilde/CoworkeeLib.git",
@@ -2350,7 +2350,7 @@
    "name": "mudex-webcomponents",
    "version": "9.14.0",
    "description": "MudBlazor.Extensions components as browser custom elements",
-   "downloads": 3839,
+   "downloads": 3905,
    "icon": null,
    "url": "https://www.npmjs.com/package/mudex-webcomponents",
    "repo": "git+https://github.com/fgilde/MudBlazor.Extensions.git",
@@ -2473,7 +2473,7 @@
    "name": "sabio-typescript-client",
    "version": "1.0.48",
    "description": "This is a Typescript client for SABIO Knowledge API",
-   "downloads": 1303,
+   "downloads": 1304,
    "icon": null,
    "url": "https://www.npmjs.com/package/sabio-typescript-client",
    "repo": null,
@@ -2488,7 +2488,7 @@
    "name": "@fgilde/ngx-property-grid",
    "version": "9.0.6",
    "description": "A small and simple property grid in angular to view/edit POJOs, excellent if you have a \"settings\" object you want to give the user to edit.",
-   "downloads": 1263,
+   "downloads": 1266,
    "icon": null,
    "url": "https://www.npmjs.com/package/@fgilde/ngx-property-grid",
    "repo": "git+https://github.com/fgilde/ngx-property-grid.git",
@@ -2529,21 +2529,6 @@
   },
   {
    "registry": "nuget",
-   "name": "Playzor.Core",
-   "version": "1.1.3",
-   "description": "Compiles blazor components in the browser with roslyn: code files, razor pipeline, nuget resolution and the server seam (IPlayzorApi, IPlayzorSnippetStore) the Playzor editor is built on.",
-   "downloads": 848,
-   "icon": "https://api.nuget.org/v3-flatcontainer/playzor.core/1.1.3/icon",
-   "url": "https://www.nuget.org/packages/Playzor.Core",
-   "repo": null,
-   "tags": [
-    "Blazor",
-    "Roslyn",
-    "Compiler"
-   ]
-  },
-  {
-   "registry": "nuget",
    "name": "Playzor.Blazor.Editor",
    "version": "1.1.3",
    "description": "The Playzor playground as a Blazor component: monaco editors for any number of files, roslyn compiling in the browser, dockable panels for file tree, preview, errors and console, and a tool bar whose built in buttons can be picked and extended.",
@@ -2574,21 +2559,6 @@
   },
   {
    "registry": "nuget",
-   "name": "Playzor.UserComponents",
-   "version": "1.1.3",
-   "description": "Placeholder assembly for the component a Playzor preview runs. The host renders its __Main component and the editor swaps the assembly for the freshly compiled snippet on every run.",
-   "downloads": 779,
-   "icon": "https://api.nuget.org/v3-flatcontainer/playzor.usercomponents/1.1.3/icon",
-   "url": "https://www.nuget.org/packages/Playzor.UserComponents",
-   "repo": null,
-   "tags": [
-    "Blazor",
-    "Playzor",
-    "Playground"
-   ]
-  },
-  {
-   "registry": "nuget",
    "name": "Nextended.Aspire.Hosting.SigNoz",
    "version": "10.1.76",
    "description": "SigNoz for .NET Aspire — ClickHouse, the SigNoz OpenTelemetry collector and SigNoz (traces, metrics, logs, dashboards and alerts in one UI) as composable container resources, with a provisioned admin, ready-made dashboards and alert rules for .NET services, and OpenID Connect sign-in in front.",
@@ -2607,7 +2577,7 @@
    "name": "@fgilde/dockwipe",
    "version": "1.0.9",
    "description": "Can delete the whole world of docker images",
-   "downloads": 474,
+   "downloads": 475,
    "icon": null,
    "url": "https://www.npmjs.com/package/@fgilde/dockwipe",
    "repo": "git+https://github.com/fgilde/dockwipe.git",
@@ -2709,21 +2679,6 @@
   },
   {
    "registry": "nuget",
-   "name": "MidwayProxy.Client",
-   "version": "0.1.5",
-   "description": "Client, models and expression language for Midway, the developer debugging proxy: read recorded traffic, wait for and assert on requests in integration tests, add mocks, delays, failures and breakpoints from code.",
-   "downloads": 0,
-   "icon": "https://api.nuget.org/v3-flatcontainer/midwayproxy.client/0.1.5/icon",
-   "url": "https://www.nuget.org/packages/MidwayProxy.Client",
-   "repo": null,
-   "tags": [
-    "midway",
-    "proxy",
-    "debugging"
-   ]
-  },
-  {
-   "registry": "nuget",
    "name": "Coworkee.Search.Meilisearch",
    "version": "0.1.57",
    "description": "Meilisearch provider for Coworkee.Search: a light search engine in one small container; no fuzzy filters.",
@@ -2739,12 +2694,57 @@
   },
   {
    "registry": "nuget",
+   "name": "MidwayProxy.Client",
+   "version": "0.1.5",
+   "description": "Client, models and expression language for Midway, the developer debugging proxy: read recorded traffic, wait for and assert on requests in integration tests, add mocks, delays, failures and breakpoints from code.",
+   "downloads": 0,
+   "icon": "https://api.nuget.org/v3-flatcontainer/midwayproxy.client/0.1.5/icon",
+   "url": "https://www.nuget.org/packages/MidwayProxy.Client",
+   "repo": null,
+   "tags": [
+    "midway",
+    "proxy",
+    "debugging"
+   ]
+  },
+  {
+   "registry": "nuget",
    "name": "Coworkee.Search.OpenSearch",
    "version": "0.1.57",
    "description": "OpenSearch provider for Coworkee.Search: the open-source fork of Elasticsearch, same REST API, Apache 2.0.",
    "downloads": 0,
    "icon": "https://api.nuget.org/v3-flatcontainer/coworkee.search.opensearch/0.1.57/icon",
    "url": "https://www.nuget.org/packages/Coworkee.Search.OpenSearch",
+   "repo": null,
+   "tags": [
+    "coworkee",
+    "framework",
+    "modular"
+   ]
+  },
+  {
+   "registry": "nuget",
+   "name": "Coworkee.Widgets.Server",
+   "version": "0.1.57",
+   "description": "The API side of Coworkee web components: serves the widgets app and its loader script to any site, the manifest, a preview page per component, the popup sign-in with per-site consent, anonymous endpoints with rate limits and captcha, and one public boot call with the theme and texts.",
+   "downloads": 0,
+   "icon": "https://api.nuget.org/v3-flatcontainer/coworkee.widgets.server/0.1.57/icon",
+   "url": "https://www.nuget.org/packages/Coworkee.Widgets.Server",
+   "repo": null,
+   "tags": [
+    "coworkee",
+    "framework",
+    "modular"
+   ]
+  },
+  {
+   "registry": "nuget",
+   "name": "Coworkee.Widgets",
+   "version": "0.1.57",
+   "description": "Web components from Blazor for any page, also on other sites: custom elements with an event bus between the components and the page, the app's theme and texts, publishable keys or sign-in, a manifest for the loader and a build step that scopes their CSS.",
+   "downloads": 0,
+   "icon": "https://api.nuget.org/v3-flatcontainer/coworkee.widgets/0.1.57/icon",
+   "url": "https://www.nuget.org/packages/Coworkee.Widgets",
    "repo": null,
    "tags": [
     "coworkee",

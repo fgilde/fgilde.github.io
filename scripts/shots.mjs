@@ -161,7 +161,7 @@ for (const f of await readdir(SHOTS)) {
 /* Published packages. Fetched here rather than in the browser so the page stays on one
    same-origin request and does not depend on registry CORS policies. */
 async function nugetPackages() {
-  const r = await fetch(`https://azuresearch-usnc.nuget.org/query?q=owner:${USER}&take=100&prerelease=false`,
+  const r = await fetch(`https://azuresearch-usnc.nuget.org/query?q=owner:${USER}&take=1000&prerelease=false`,
     { signal: AbortSignal.timeout(25000) });
   if (!r.ok) throw new Error(`nuget search ${r.status}`);
   const { data } = await r.json();
